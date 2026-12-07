@@ -1,0 +1,22 @@
+# ModelSim / QuestaSim generated files
+work/
+transcript
+transcript.*
+*.wlf
+vsim.dbg
+
+# Quartus Prime generated files
+db/
+incremental_db/
+output_files/
+simulation/modelsim/
+*.qws
+*.log
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
